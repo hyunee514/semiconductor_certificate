@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%AA%9C%3C/text%3E%3C/svg%3E">
-<title>반도체설비보전기능사 PLC 제어작업 래더 강의노트</title>
+<title>성현쌤의 PLC 제어작업 래더 강의노트</title>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans+KR:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#eaf0f5;--ink:#10243b;--mut:#51657d;--card:#fff;--line:#c3d0de;--acc:#0b6e66;--sb:#d5f2e3;--rb:#fbdcdc;--nb:#dbe7ff;--fb:#fff0b8;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -40,12 +40,13 @@ svg rect{stroke:var(--ink);stroke-width:1.6;fill:var(--card)}
 svg rect.set{fill:var(--sb)}svg rect.rst{fill:var(--rb)}svg rect.num{fill:var(--nb)}svg rect.ff{fill:var(--fb)}
 .warn{border-color:var(--acc);background:var(--sb);color:var(--ink)}
 .lg span{display:inline-block;margin:2px 6px 2px 0;padding:1px 10px;border:1.5px solid var(--ink);border-radius:4px;font-size:13px}
+footer{margin-top:56px;padding-top:16px;border-top:1.5px solid var(--ink);color:var(--mut);font-size:14px;line-height:1.7}footer b{color:var(--ink)}
 </style>
 </head>
 <body>
 <main>
 <header>
-<h1>PLC 제어작업 래더 강의노트</h1>
+<h1>성현쌤의 PLC 제어작업 래더 강의노트</h1>
 <p class="sub">반도체설비보전기능사 실기 · 공개과제 1~12 · 울산직업교육복합센터 실습 장비(Q 시리즈) 기준</p>
 <nav><a href="#io">입출력</a><a href="#frame">뼈대</a><a href="#ladder">래더도</a><a href="#each">과제별</a><a href="#series">시리즈 비교</a><a href="#blink">점멸 레시피</a><a href="#tasks">12과제</a><a href="#tips">실수 모음</a></nav>
 </header>
@@ -136,6 +137,10 @@ svg rect.set{fill:var(--sb)}svg rect.rst{fill:var(--rb)}svg rect.num{fill:var(--
 <p>5. 연속동작에서 카운터 C0는 마지막 스텝에서만 올라가야 하고, 초기화 때 <code>RST C0</code>도 해야 합니다.</p>
 <p>6. 한 스텝 안에서 같은 코일을 OUT과 SET으로 섞어 쓰지 마세요.</p>
 </div>
+<footer>
+<p><b>Made by 성현쌤</b></p>
+<p>이 자료의 무단 복제, 배포, 전재를 금지합니다.</p>
+</footer>
 </main>
 <script>
 const RH=56,m=RH/2;
